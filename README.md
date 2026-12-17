@@ -42,5 +42,7 @@ A curated list of awesome TrackMania Nations Forever resources
 ### Other
 * https://github.com/EvoTM/awesome-trackmania
 * https://github.com/Panimioul/TwitchPlaysTMNF
+* [ForeverTAS](https://skycrafter-dev.github.io/ForeverTAS/) - TAS tool for TMNF/TMUF: bruteforce searches on the CPU and on NVIDIA and AMD graphics cards, with the game's exact physics.
+* [ForeverValidator](https://skycrafter-dev.github.io/ForeverValidator/) - Validates TMNF/TMUF replays outside the game with a bit-exact rebuild of the physics; also a C++ library.
 * [Sign Packs](https://tmnforever.tm-exchange.com/main.aspx?action=tracksigns)
 
